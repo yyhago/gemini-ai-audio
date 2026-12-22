@@ -2,6 +2,8 @@
 
 Base de uma aplicação que permite transcrever arquivos de áudio em português e traduzi-los para diferentes idiomas usando IA.
 
+> **Status:** projeto de estudo concluído em 2025, mantido aqui como registro do meu aprendizado. Ele não recebe mais manutenção, então versões de bibliotecas e modelos de IA podem ter mudado desde então.
+
 ## Projeto:
 ![Pagina Inicial](./assets/image.png)
 
