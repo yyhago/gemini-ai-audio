@@ -5,13 +5,13 @@ Base de uma aplicação que permite transcrever arquivos de áudio em português
 > **Status:** projeto de estudo concluído em 2025, mantido aqui como registro do meu aprendizado. Ele não recebe mais manutenção, então versões de bibliotecas e modelos de IA podem ter mudado desde então.
 
 ## Projeto:
-![Pagina Inicial](./assets/image.png)
+![Página inicial](./assets/image.png)
 
 ## Funcionalidades
 
 - Upload de arquivos de áudio em formato MP3 ou WAV
 - Player de áudio incorporado
-- Transcrição automática para português
+- Transcrição automática de áudio em português
 - Tradução para vários idiomas usando a API Gemini
 - Interface amigável construída com Streamlit
 
@@ -51,7 +51,7 @@ Base de uma aplicação que permite transcrever arquivos de áudio em português
 
 ## Como Obter a API do Gemini
 
-1. Acesse [Google AI Studio](https://makersuite.google.com/app/apikey)
+1. Acesse [Google AI Studio](https://aistudio.google.com/)
 2. Crie ou faça login em sua conta Google
 3. Crie um novo projeto se necessário
 4. Gere uma nova chave API
@@ -67,7 +67,7 @@ Base de uma aplicação que permite transcrever arquivos de áudio em português
 ## Observações
 
 - A precisão da transcrição pode variar dependendo da qualidade do áudio
-- O aplicativo suporta transcrição de áudio em português do Brasil (pt-BR) e Inglês
+- O aplicativo transcreve áudio em português do Brasil (pt-BR), de até 1 minuto
 - A tradução é limitada pelos idiomas suportados pela API Gemini
 
 ## Resolução de Problemas

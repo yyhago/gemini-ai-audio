@@ -10,7 +10,6 @@ import subprocess
 
 st.set_page_config(
     page_title="Tradutor de Áudio",
-    page_icon="🎙️",
     layout="wide"
 )
 
@@ -39,7 +38,7 @@ dotenv.load_dotenv()
 try:
     GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
     if not GEMINI_API_KEY:
-        st.error("⚠️ Chave API Gemini não encontrada. Configure a variável GEMINI_API_KEY no arquivo .env.")
+        st.error("Chave API Gemini não encontrada. Configure a variável GEMINI_API_KEY no arquivo .env.")
         st.stop()
     
     genai.configure(api_key=GEMINI_API_KEY)
@@ -116,7 +115,7 @@ def traduzir_texto(texto, idioma_destino):
     except Exception as e:
         return None, f"Erro ao traduzir o texto: {str(e)}"
 
-st.title("🎙️ Tradutor de Áudio Avançado")
+st.title("Tradutor de Áudio Avançado")
 st.markdown("""
 Transcreva áudios em português e traduza para diversos idiomas usando IA.
 O áudio deve ter no máximo 1 minuto para melhor reconhecimento.
@@ -125,7 +124,7 @@ O áudio deve ter no máximo 1 minuto para melhor reconhecimento.
 col1, col2 = st.columns([1, 1])
 
 with col1:
-    st.subheader("📤 Upload de Áudio")
+    st.subheader("Upload de Áudio")
     arquivo_audio = st.file_uploader(
         "Selecione um arquivo MP3 ou WAV",
         type=["mp3", "wav"],
@@ -153,7 +152,7 @@ with col1:
 
 with col2:
     if arquivo_audio:
-        st.subheader("🔊 Pré-visualização")
+        st.subheader("Pré-visualização")
         st.audio(arquivo_audio)
         
         file_details = {
@@ -165,7 +164,7 @@ with col2:
     else:
         st.info("Aguardando upload do arquivo de áudio...")
 
-if arquivo_audio and st.button("🔊 Transcrever e Traduzir", type="primary"):
+if arquivo_audio and st.button("Transcrever e Traduzir", type="primary"):
     with st.spinner("Processando..."):
         try:
             temp_dir = "temp_audio"
@@ -228,7 +227,7 @@ if arquivo_audio and st.button("🔊 Transcrever e Traduzir", type="primary"):
 
 
 with st.sidebar:
-    st.title("ℹ️ Sobre")
+    st.title("Sobre")
     st.info("""
     Esta aplicação utiliza:
     - Google Speech Recognition para transcrição
@@ -236,7 +235,7 @@ with st.sidebar:
     - FFmpeg para processamento de áudio
     """)
     
-    st.markdown("### 📋 Instruções")
+    st.markdown("### Instruções")
     st.markdown("""
     1. Faça upload de áudio em português
     2. Selecione o idioma de destino
@@ -244,7 +243,7 @@ with st.sidebar:
     4. Visualize e baixe os resultados
     """)
     
-    st.markdown("### ⚙️ Requisitos")
+    st.markdown("### Requisitos")
     st.markdown("""
     - Python 3.8+
     - FFmpeg instalado
@@ -252,5 +251,5 @@ with st.sidebar:
     - Conexão com internet
     """)
 
-    if st.button("🔄 Reiniciar Aplicativo"):
+    if st.button("Reiniciar Aplicativo"):
         st.rerun()
